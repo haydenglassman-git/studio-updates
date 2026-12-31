@@ -1,4 +1,4 @@
 {
- "manifest": "{\"channel\":\"test\",\"id\":\"primetime_studio\",\"issued\":\"2026-12-31T14:58:39Z\",\"package\":\"primetime_studio-2.1.1.zip\",\"sha256\":\"38b3b22971312c30abb9bde6515a03369cdc25795906cec29eb3e9e1d86415ca\",\"size\":1348443,\"version\":\"2.1.1\"}",
- "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgOIGx7KHEiBzzuUgDw5GHLjOgb8\nRz9OwAxEecMELTywIAAAAccHJpbWV0aW1lLXN0dWRpby11cGRhdGUtdGVzdAAAAAAAAAAG\nc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUxOQAAAEBGm5kU5l2C8bh/25zvo2QoKjoox6dgNG\nGQCVIZEXG54dPtWhJamESlI1LLZbo48loBf7SZfKRTNRln3Ns+2m4C\n-----END SSH SIGNATURE-----\n"
+ "manifest": "{\"channel\":\"test\",\"id\":\"primetime_studio\",\"issued\":\"2026-12-31T15:07:34Z\",\"package\":\"primetime_studio-2.1.2.zip\",\"sha256\":\"1dde806ca9737e17683297d849f8d1aef9e055894717ac8293ebfab333800f29\",\"size\":1348465,\"version\":\"2.1.2\"}",
+ "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgOIGx7KHEiBzzuUgDw5GHLjOgb8\nRz9OwAxEecMELTywIAAAAccHJpbWV0aW1lLXN0dWRpby11cGRhdGUtdGVzdAAAAAAAAAAG\nc2hhNTEyAAAAUwAAAAtzc2gtZWQyNTUxOQAAAEDLq2Z+BUTE7joSHR0F4mRPfgYhPcga2p\nBpJd0CGP0RQBv0xZh0yhckhk0vXizsR0eOlwfokUHg7lG3jFeAa+IA\n-----END SSH SIGNATURE-----\n"
 }
